@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator App</title>
+    <link rel="stylesheet" href="./index.css">
+
+</head>
+<body>
+  <div class="container">
+    
+  <div class="main">
+      <div class="display">
+        <input type="text" placeholder="0" readonly>
+      </div>
+
+    <div class="row">
+      <button onclick="allClick('AC')" class="btn">AC</button>
+      <button onclick="reverseClick()" class="btn">+/-</button>
+      <button onclick="percentClick()" class="btn">%</button>
+      <button onclick="operatorClick('/')" class="btn operator">/</button>
+    </div>
+
+    <div class="row">
+      <button onclick="btnClick(7)" class="btn number">7</button>
+      <button onclick="btnClick(8)" class="btn number">8</button>
+      <button onclick="btnClick(9)" class="btn number">9</button>
+      <button onclick="operatorClick('*')"  class="btn operator">*</button>
+    </div>
+
+    <div class="row">
+      <button onclick="btnClick(4)" class="btn number">4</button>
+      <button onclick="btnClick(5)" class="btn number">5</button>
+      <button onclick="btnClick(6)" class="btn number">6</button>
+      <button onclick="operatorClick('-')" class="btn operator">-</button>
+    </div>
+
+    <div class="row">
+      <button onclick="btnClick(1)" class="btn number">1</button>
+      <button onclick="btnClick(2)" class="btn number">2</button>
+      <button onclick="btnClick(3)" class="btn number">3</button>
+      <button onclick="operatorClick('+')" class="btn operator">+</button>
+    </div>
+
+    <div class="row">
+      <button onclick="lastEleDelete()" class="btn">C</button>
+      <button onclick="btnClick(0)" class="btn number">0</button>
+      <button class="btn" onclick="dotClick()">.</button>
+      <button onclick="equalClick('=')" class="btn equals">=</button>
+    </div>
+  </div>
+  </div>
+</body>
+<script src="./index.js"></script>
+</html>
